@@ -3,7 +3,9 @@ package com.anthonynsimon.datastructures.util;
 public class HashTableNode<K, V> {
 
     private K key;
+
     private V value;
+
     private HashTableNode<K, V> next;
 
     public HashTableNode(K key, V value) {
@@ -13,22 +15,22 @@ public class HashTableNode<K, V> {
     }
 
     public K getKey() {
-        return this.key;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public V getValue() {
-        return this.value;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setValue(V value) {
-        this.value = value;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public HashTableNode<K, V> getNext() {
-        return this.next;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setNext(HashTableNode<K, V> node) {
-        this.next = node;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

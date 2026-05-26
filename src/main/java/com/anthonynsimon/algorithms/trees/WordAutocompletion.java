@@ -2,7 +2,6 @@ package com.anthonynsimon.algorithms.trees;
 
 import com.anthonynsimon.datastructures.Trie;
 import com.anthonynsimon.datastructures.util.TrieNode;
-
 import java.util.ArrayList;
 
 public final class WordAutocompletion extends Trie<String> {
@@ -14,19 +13,13 @@ public final class WordAutocompletion extends Trie<String> {
     }
 
     public String[] autocomplete(String prefix) {
-        ArrayList<String> results = new ArrayList<>();
-
-        TrieNode<String> lastChar = getNodeAtLast(prefix);
-        depthFirstSearch(prefix, lastChar, results);
-
-        return results.toArray(new String[]{});
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private void depthFirstSearch(String prefix, TrieNode<String> node, ArrayList<String> results) {
         if (node == null) {
             return;
         }
-
         for (int i = 0; i < node.getChildren().length; i++) {
             TrieNode<String> child = node.getChild(i);
             if (child != null) {

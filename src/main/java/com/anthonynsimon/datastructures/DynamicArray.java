@@ -5,7 +5,9 @@ import java.util.Arrays;
 public class DynamicArray<E> {
 
     private final int growthFactor = 2;
+
     protected int size;
+
     protected E[] data;
 
     public DynamicArray(int initialCapacity) {
@@ -18,31 +20,23 @@ public class DynamicArray<E> {
     }
 
     public void add(E item) {
-        ensureCapacity();
-        this.data[size()] = item;
-        this.size++;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public E get(int index) throws IndexOutOfBoundsException {
-        if (isOutOfBounds(index)) {
-            throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + capacity());
-        }
-        return this.data[index];
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void set(int index, E item) throws IndexOutOfBoundsException {
-        if (isOutOfBounds(index)) {
-            throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + capacity());
-        }
-        this.data[index] = item;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public int capacity() {
-        return this.data.length;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public int size() {
-        return this.size;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private boolean isOutOfBounds(int index) {

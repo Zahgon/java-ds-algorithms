@@ -3,6 +3,7 @@ package com.anthonynsimon.datastructures.util;
 public class HeapNode<T> {
 
     public int priority;
+
     public T data;
 
     public HeapNode(int priority, T data) {
@@ -11,6 +12,6 @@ public class HeapNode<T> {
     }
 
     public String toString() {
-        return "HeapNode priority: " + priority + " data: " + data;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

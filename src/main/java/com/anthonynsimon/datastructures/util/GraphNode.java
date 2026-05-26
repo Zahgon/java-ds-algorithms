@@ -5,6 +5,7 @@ import java.util.ArrayList;
 public class GraphNode {
 
     protected String id;
+
     protected ArrayList<GraphNode> neighbors;
 
     public GraphNode(String id) {
@@ -13,30 +14,26 @@ public class GraphNode {
     }
 
     public String getId() {
-        return this.id;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setId(String id) {
-        this.id = id;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean hasNeighbor(GraphNode node) {
-        return this.neighbors.contains(node);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void addNeighbor(GraphNode node) {
-        if (this.neighbors.contains(node)) {
-            return;
-        }
-
-        this.neighbors.add(node);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void removeNeighbor(GraphNode node) {
-        this.neighbors.remove(node);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ArrayList<GraphNode> neighbors() {
-        return this.neighbors;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

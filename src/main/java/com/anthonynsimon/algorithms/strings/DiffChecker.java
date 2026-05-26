@@ -5,21 +5,7 @@ public final class DiffChecker {
     // Returns if the the strings are just one edit away
     // It could be a character replacement, insertion or removal difference
     public static boolean areOneEditAway(String strA, String strB) {
-        String shorterStr = strA.length() < strB.length() ? strA : strB;
-        String largerStr = strA.length() < strB.length() ? strB : strA;
-
-        // Return false if the difference in length between them is larger than 1
-        if (largerStr.length() - shorterStr.length() > 1) {
-            return false;
-        }
-
-        if (largerStr.length() == shorterStr.length()) {
-            // Check for number of differences in chars
-            return hasOneDiff(strA, strB);
-        } else {
-            // Check for a diff, besides the additional char somewhere in the larger string
-            return hasNoDiff(shorterStr, largerStr);
-        }
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private static boolean hasOneDiff(String strA, String strB) {

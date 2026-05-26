@@ -1,23 +1,13 @@
 package com.anthonynsimon.algorithms.trees;
 
 import com.anthonynsimon.datastructures.BinarySearchTree;
-
 import java.util.Arrays;
 
 public final class BuildMinHeightTree<T extends Comparable<T>> {
 
     // Returns a minimum height tree
     public BinarySearchTree<T> build(T[] data) {
-        BinarySearchTree<T> tree = new BinarySearchTree<>();
-
-        // Only add nodes to the tree if data array is not empty
-        if (data.length > 0) {
-            Arrays.sort(data);
-
-            buildWorker(data, tree, 0, data.length - 1);
-        }
-
-        return tree;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Build the minimum height tree using a divide and conquer strategy
@@ -27,12 +17,10 @@ public final class BuildMinHeightTree<T extends Comparable<T>> {
         if (min > max) {
             return;
         }
-
         // Calculate partition middle index
         int middle = (min + max) / 2;
         // Insert data at middle index
         tree.insert(data[middle]);
-
         // Recursively partition the data...
         buildWorker(data, tree, min, middle - 1);
         buildWorker(data, tree, middle + 1, max);

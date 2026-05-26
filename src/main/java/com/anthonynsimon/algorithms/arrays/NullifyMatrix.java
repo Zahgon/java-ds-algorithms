@@ -3,38 +3,16 @@ package com.anthonynsimon.algorithms.arrays;
 public final class NullifyMatrix {
 
     public static int[][] nullify(int[][] matrix) {
-        if (matrix.length == 0) {
-            return matrix;
-        }
-
-        // Return early if row length is not uniform
-        if (!hasUniformRows(matrix)) {
-            return matrix;
-        }
-
-        // Prepare helper arrays for marking position of 0's
-        boolean[] nullableRows = new boolean[matrix.length];
-        boolean[] nullableColumns = new boolean[matrix[0].length];
-
-        // Scan and mark the position of each '0' found
-        scanAndMarkNullable(matrix, nullableRows, nullableColumns);
-
-        // Go through helper arrays and nullify the column and row of for each '0' marked
-        nullifyRows(matrix, nullableRows);
-        nullifyColumns(matrix, nullableColumns);
-
-        return matrix;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private static boolean hasUniformRows(int[][] matrix) {
         int rowLength = matrix[0].length;
-
         for (int i = 0; i < matrix.length; i++) {
             if (matrix[i].length != rowLength) {
                 return false;
             }
         }
-
         return true;
     }
 

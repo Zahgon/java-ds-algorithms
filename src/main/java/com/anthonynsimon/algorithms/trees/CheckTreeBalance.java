@@ -8,18 +8,7 @@ public final class CheckTreeBalance<T extends Comparable<T>> {
     // Solution is O(N) becase the height of the subtree is calculated at the same time
     // that the balance is checked, so the tree is traversed only once.
     public boolean isTreeBalanced(BinarySearchTree<T> tree) {
-        // Recursively check the balance per level
-        int balance = checkBalance(tree.getRootNode());
-
-
-        // If return is special value, that means that there was an unbalanced section
-        // and special value was propagated up the recursion
-        if (balance == Integer.MIN_VALUE) {
-            return false;
-        }
-
-        // Otherwise tree is balanced
-        return true;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Recursively traverse the tree checking difference in heights
@@ -30,22 +19,17 @@ public final class CheckTreeBalance<T extends Comparable<T>> {
         if (node == null) {
             return -1;
         }
-
         int balanceLeft = checkBalance(node.getLeft());
         int balanceRight = checkBalance(node.getRight());
-
         // Continue propagating if special value was returned
         if (balanceLeft == Integer.MIN_VALUE || balanceRight == Integer.MIN_VALUE) {
             return Integer.MIN_VALUE;
         }
-
         int heightDiff = Math.abs((1 + balanceLeft) - (1 + balanceRight));
-
         // Start the propagation if unbalanced found
         if (heightDiff > 1) {
             return Integer.MIN_VALUE;
         }
-
         // If all is good, return balance
         return heightDiff;
     }

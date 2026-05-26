@@ -3,6 +3,7 @@ package com.anthonynsimon.datastructures.util;
 public class SinglyNode<T> {
 
     private T data;
+
     private SinglyNode<T> next;
 
     public SinglyNode(T data) {
@@ -16,18 +17,18 @@ public class SinglyNode<T> {
     }
 
     public T getData() {
-        return this.data;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setData(T data) {
-        this.data = data;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public SinglyNode<T> getNext() {
-        return this.next;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setNext(SinglyNode<T> next) {
-        this.next = next;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

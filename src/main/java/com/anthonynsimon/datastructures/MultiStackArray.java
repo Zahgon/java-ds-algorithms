@@ -4,71 +4,51 @@ package com.anthonynsimon.datastructures;
 public final class MultiStackArray<T> {
 
     private int stackCount;
+
     private int stackCapacity;
+
     private T[] data;
+
     private int[] topIndices;
 
     public MultiStackArray(int numberOfStacks, int stackCapacity) {
         if (numberOfStacks < 0 || stackCapacity < 0) {
             throw new IndexOutOfBoundsException("MultiStack must be of at least 1 stack with 1 slot currentCapacity");
         }
-
         this.stackCount = numberOfStacks;
         this.stackCapacity = stackCapacity;
         this.topIndices = new int[numberOfStacks];
-
         // It is safe to suppress unchecked exception because the array we're creating
         // is of the same type as the one passed.
         @SuppressWarnings("unchecked")
-        T[] data = (T[]) new Object[numberOfStacks * stackCapacity]; // Create the array that will hold as the stacks
+        T[] // Create the array that will hold as the stacks
+        data = (T[]) new Object[numberOfStacks * stackCapacity];
         this.data = data;
     }
 
     // Pushes new data to stack at given index if not full
     public void push(int stackIndex, T value) {
-        if (isOutOfBounds(stackIndex)) {
-            throw new IndexOutOfBoundsException("Provided stack index is out of bounds");
-        }
-
-        if (isStackFull(stackIndex)) {
-            throw new IndexOutOfBoundsException("Stack with provided index is at full currentCapacity");
-        }
-
-        // Place new data in next available slot
-        this.data[getTopIndexForStack(stackIndex) + 1] = value;
-        this.topIndices[stackIndex]++;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Returns data at top of stack with given index after removing it
     public T pop(int stackIndex) {
-        if (isOutOfBounds(stackIndex)) {
-            throw new IndexOutOfBoundsException("Provided stack index is out of bounds");
-        }
-
-        if (isStackEmpty(stackIndex)) {
-            throw new IndexOutOfBoundsException("Stack with provided index is empty");
-        }
-
-        int topIndex = getTopIndexForStack(stackIndex);
-        T temp = this.data[topIndex];
-        this.data[topIndex] = null;
-        this.topIndices[stackIndex]--;
-        return temp;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Returns data at top of stack with given index
     public T peek(int stackIndex) {
-        return this.data[getTopIndexForStack(stackIndex)];
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Returns number of elements held by stack with given index
     public int sizeOfStack(int stackIndex) {
-        return getTopIndexForStack(stackIndex) - (stackIndex * this.stackCapacity);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     // Returns number of stacks being held in array
     public int stackCount() {
-        return this.stackCount;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     private int getTopIndexForStack(int stackIndex) {

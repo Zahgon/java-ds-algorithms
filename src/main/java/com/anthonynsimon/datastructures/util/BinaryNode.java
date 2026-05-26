@@ -1,9 +1,13 @@
 package com.anthonynsimon.datastructures.util;
 
 public class BinaryNode<T> {
+
     private T data;
+
     private BinaryNode<T> left;
+
     private BinaryNode<T> right;
+
     private BinaryNode<T> parent;
 
     public BinaryNode(T data, BinaryNode<T> parent) {
@@ -12,87 +16,66 @@ public class BinaryNode<T> {
     }
 
     public T getData() {
-        return this.data;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setData(T data) {
-        this.data = data;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public BinaryNode<T> getLeft() {
-        return this.left;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setLeft(BinaryNode<T> newNode) {
-        this.left = newNode;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public BinaryNode<T> getRight() {
-        return this.right;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setRight(BinaryNode<T> newNode) {
-        this.right = newNode;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public BinaryNode<T> getParent() {
-        return this.parent;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setParent(BinaryNode<T> newParent) {
-        this.parent = newParent;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean hasAnyChildren() {
-        return this.left != null || this.right != null;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean hasBothChildren() {
-        return this.left != null && this.right != null;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean hasLeftChild() {
-        return this.left != null;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean hasRightChild() {
-        return this.right != null;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean isLeftChild() {
-        if (this.parent != null) {
-            return this.parent.getLeft() == this;
-        }
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean isRightChild() {
-        if (this.parent != null) {
-            return this.parent.getRight() == this;
-        }
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean isRoot() {
-        return this.parent == null;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public int getMaxHeight() {
-        if (!hasAnyChildren()) {
-            return 0;
-        } else {
-            int leftMaxHeight = 0;
-            int rightMaxHeight = 0;
-
-            if (hasLeftChild()) {
-                leftMaxHeight = this.left.getMaxHeight();
-            }
-
-            if (hasRightChild()) {
-                rightMaxHeight = this.right.getMaxHeight();
-            }
-
-            return 1 + (leftMaxHeight > rightMaxHeight ? leftMaxHeight : rightMaxHeight);
-        }
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }
